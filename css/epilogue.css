@@ -1,0 +1,22 @@
+.epRoom{position:absolute;inset:0;background:#202439 url('../assets/backgrounds/room3.png') center/cover}
+.epQuiet{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:2cqh;background:#0d132496;color:#fff0d1;text-align:center;padding:4%}
+.epQuiet h2,.epQuiet p{margin:0}
+.epQuiet p{font-size:clamp(16px,4.8cqh,27px);line-height:1.5;word-break:keep-all}
+.epButton{padding:.25em .8em;border:1px solid #a58255;border-radius:4px;background:#1c2739;color:#ffe5b8;font-size:clamp(13px,3.7cqh,18px);line-height:1.2}
+.epButton.primary{background:#f1d09a;color:#382318}
+.epButton:focus-visible{outline:2px solid #a05d36;outline-offset:2px}
+.epRead{background:#0a1020e8}
+.epLetter{display:grid;grid-template-rows:auto minmax(0,1fr) auto;width:min(89%,680px);height:min(90%,440px);padding:clamp(8px,2.7cqh,18px) clamp(12px,4cqw,30px);background:#f3e3c7;color:#312317;box-shadow:0 6px 32px #0008;border:1px solid #ba9266;text-align:left;border-radius:5px}
+.epLetter header,.epLetter footer{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.epLetter header{font-weight:700;font-size:clamp(13px,4cqh,19px);border-bottom:1px solid #a67e52;padding-bottom:5px}
+.epLetter footer{justify-content:flex-end;padding-top:4px;border-top:1px solid #a67e524d}
+.epSheetText{overflow:auto;overscroll-behavior:contain;font-size:clamp(14px,4.3cqh,22px);line-height:1.57;word-break:keep-all}
+.epSheetText,.epSheetText *{touch-action:pan-y}
+.epSheetText p{margin:.58em 0;white-space:pre-wrap}
+.epAlbumPhoto{position:absolute;height:61cqh;aspect-ratio:2880/3281;left:50%;top:35%;transform:translate(-50%,-50%) rotate(-4deg);background:url('../assets/objects/dec22.webp') center/contain no-repeat;box-shadow:0 5px 18px #000a}
+.epEnd{flex-direction:row;gap:5cqw}
+.epEnd .epAlbumPhoto{position:static;transform:rotate(-4deg);height:65cqh}
+.epEndActions{display:flex;justify-content:center;flex-wrap:wrap;gap:6px;margin-top:8px}
+@media(max-height:340px){.epLetter{height:94%;padding-block:6px}.epQuiet{gap:1cqh}}
+.epCountdown b{font:700 19cqh/1 Georgia,serif;text-shadow:0 3px 15px #000}
+.epLetter header .epButton{min-height:44px}

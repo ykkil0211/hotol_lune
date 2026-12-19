@@ -1,0 +1,53 @@
+/* Keep the journal and investigation controls thumb-sized in short landscape viewports. */
+#game .bar>div{display:flex;align-items:center;gap:8px}
+#game .bar button:is([data-a="book"],[data-a="journal"]){
+ display:inline-flex;align-items:center;justify-content:center;gap:6px;
+ height:clamp(56px,12cqh,68px);min-width:106px;padding:0 12px;
+ background:linear-gradient(#243146f5,#101827f5);border:1px solid #edc38e;
+ box-shadow:0 2px 7px #09091388,inset 0 0 0 3px #121825;border-radius:12px
+}
+#game .bar img{width:clamp(30px,7cqh,36px);height:auto}
+#game .bar button:is([data-a="book"],[data-a="journal"]):after{
+ content:"기록부";font:600 clamp(15px,3.5cqh,18px)/1.2 sans-serif;color:#ffe7bd
+}
+#game .bar [data-a="settings"]{width:48px;height:50px;font-size:clamp(22px,5.5cqh,30px)}
+#game .bar button:active{background-color:#574328;transform:scale(.96)}
+#game .spot{min-width:60px;min-height:60px}
+#game .spot:before{width:clamp(24px,5.5cqh,32px);height:clamp(24px,5.5cqh,32px)}
+#game .spot:after{font-size:clamp(15px,3.7cqh,19px);padding:4px 12px;border:1px solid #eec28099;border-radius:8px;top:calc(50% + 15px)}
+#game .spot[data-a="obj3"]:after{left:auto}
+#game .spot:active:before{background:#ffc461}
+#game .spot:is([data-a="mail"],[data-a="mail2"],[data-a="tape"],[data-a="sound2"]){
+ width:clamp(52px,8cqw,88px)!important;min-width:0
+}
+#game .spot:is([data-a="mail"],[data-a="mail2"]){left:min(81%,calc(85% - 30px))!important}
+#game .spot:is([data-a="tape"],[data-a="sound2"]){left:max(89.6%,calc(85% + 30px))!important}
+#game .log{min-height:48px;font-size:max(15px,4.25cqh)}
+#game .log button{font-size:max(16px,3.9cqh)}
+#game .focus~div .action,#game .board~div.hintline .action{min-height:50px;font-size:max(15px,3.8cqh)}
+#game .bar{padding-top:clamp(3px,1.5cqh,10px)}
+@media(max-height:420px),(max-width:810px){
+ #game .two .bar>div{gap:5px}
+ #game .two .bar .hub{font-size:14px}
+ #game .two .bar span{font-size:11px}
+ #game .two .bar{padding-inline:1.5%}
+ #game .two .bar button[data-a="journal"]{min-width:98px;padding:0 8px}
+ #game .sheet2{height:min(70cqh,calc(100cqh - 110px));top:calc(50% + 9px)}
+}
+#game .phoneView{display:grid;grid-template-rows:14% minmax(0,1fr) clamp(58px,20%,84px);grid-template-columns:100%;gap:0;justify-items:center;justify-content:stretch;align-items:center}
+#game .phoneView .focus{height:100%;width:auto;aspect-ratio:2;max-width:92%;min-height:0;min-width:0;background-size:100% 202%}
+#game .phoneView .log{width:76%;left:12%;bottom:5%;min-height:44px}
+#game .phoneView .readout{background:#18181d;color:#ffe2ab;font-size:clamp(13px,4cqh,22px)}
+#game .phoneActions{width:100%;display:flex;justify-content:center;align-items:center;z-index:2}
+#game .phoneActions button{width:clamp(216px,42%,340px);height:clamp(48px,14cqh,62px);padding:0 8px;font-size:clamp(16px,4cqh,21px);letter-spacing:.04em;background:#f5d399;color:#311c11;border:2px solid #ffe8bb;border-radius:9px;font-weight:700;white-space:nowrap}
+#game .phoneActions button:active{background:#fff0cd}
+/* Compact landscape preview with the browser or annotation bars open. */
+@media (max-height:200px){
+ #game .phoneView{grid-template-rows:minmax(0,1fr) min(52px,55%);animation:none}
+ #game .phoneView small{display:none}
+ #game .phoneView .focus{width:100%;background-size:cover;background-position:center 22%}
+ #game .phoneView .log{width:min(76%,290px);left:50%;bottom:50%;transform:translate(-50%,50%);min-height:0;height:min(44px,100%)}
+ #game .phoneView .log button{font-size:13px}
+ #game .phoneActions button{width:90%;height:min(46px,49dvh);min-height:0;font-size:15px}
+ #game .phoneView .close{top:0;right:0;font-size:24px}
+}

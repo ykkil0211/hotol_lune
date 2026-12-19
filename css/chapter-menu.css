@@ -1,0 +1,17 @@
+.titleActions{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.chaptersToggle{padding:0 14px;border:1px solid #b88b5a;border-radius:5px;background:#121b2cdb;color:#ffe0ad;font-size:clamp(13px,4cqh,19px)}
+.pickerVeil{background:#090f1dd4}
+.chapterPicker{position:relative;inset:auto;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;width:min(88%,530px);height:auto;max-height:94%;background:#121a2a;border:1px solid #896740;box-shadow:0 12px 44px #0009;border-radius:10px;padding:clamp(8px,2.7cqh,16px);text-align:left}
+.chapterPicker header{display:flex;align-items:center;justify-content:space-between;flex:none;padding-left:8px;margin-bottom:4px}
+.chapterPicker h2{margin:0;font-size:clamp(20px,6cqh,29px);color:#ffe7c1}
+.chapterClose,.chapterReset{color:#eac599;font-size:clamp(13px,3.6cqh,16px);padding:0 10px}
+.chapterReset{align-self:flex-end;flex:none}
+.chapterList{overflow:auto;overscroll-behavior:contain;min-height:0}
+.chapterList,.chapterList *{touch-action:pan-y}
+.chapterRow{display:grid;grid-template-columns:1.7em minmax(0,1fr) auto;gap:8px;width:100%;align-items:center;padding:0 10px;border-top:1px solid #d5a67635;text-align:left;color:#fff0d4;font-size:clamp(14px,4cqh,18px)}
+.chapterRow small{letter-spacing:0;color:#ebca9f;font-size:clamp(11px,3.4cqh,14px);white-space:nowrap}
+.chapterNumber{color:#eecc91}
+.chapterRow:active,.chaptersToggle:active,.chapterClose:active,.chapterReset:active{background:#2c3448}
+.chapterRow:focus-visible,.chaptersToggle:focus-visible,.chapterClose:focus-visible,.chapterReset:focus-visible{outline:2px solid #ffe0ad;outline-offset:-2px}
+@media(max-height:365px){.chapterPicker{width:min(94%,740px)}.chapterList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px}.chapterPicker header{margin-bottom:0}}
+@media(max-width:600px){.chapterRow{gap:4px;padding-inline:4px;font-size:12px}}

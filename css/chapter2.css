@@ -1,0 +1,69 @@
+.chapterLink{display:block;margin-top:1cqh;font-size:3.8cqh;color:#ffddae;letter-spacing:.08em}
+.two{position:absolute;inset:0;isolation:isolate;background:#11101d url('../assets/backgrounds/table.png') center/cover;animation:appear .32s}
+.two:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(#080c19ca,transparent 18%,transparent 80%,#080a16da)}
+.two.dim:before{background:#0e101ac2;backdrop-filter:blur(3px)}
+.two .bar{height:14%;padding:.4% 2%}
+.two .bar span{font-size:3cqh;letter-spacing:.09em}
+.two .bar button{font-size:4.1cqh}
+.two .bar .hub{font-size:3.2cqh}
+.two .bar img{width:4.9cqh}
+.two .hint{font-size:clamp(12px,3.55cqh,20px);bottom:2%;max-width:98%;text-align:center}
+.two .spot:after{display:none}
+.two .talk{z-index:5}
+.thread{position:absolute;top:75%;left:23%;height:13%;width:53%;transform:translateY(-50%);background:transparent}
+.thread i{position:absolute;left:0;top:50%;width:var(--pull,0%);height:3px;background:#ffd783;box-shadow:0 0 10px #fc5}
+.thread i:after{position:absolute;content:'';right:-7px;top:-7px;width:14px;height:14px;border:1px solid #fff4c6;border-radius:50%;background:#91371f;box-shadow:0 0 12px #fff7a7}
+.thread b{position:absolute;top:-17%;left:5%;font-size:5cqh;color:#832719}
+.sheet2,.windowshot,.postcard{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);height:71cqh;aspect-ratio:1.5;background:#e5cea4;padding:.9cqh;box-shadow:0 12px 38px #04000bbb;outline:1px solid #553731}
+.sheet2{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:1cqh;background:#35221a}
+.pane,.windowshot,.detail2,.sliver{background-image:url('../assets/objects/dec22.webp');background-size:cover}
+.pane{position:relative;background-size:200% 200%;box-shadow:0 3px 6px #080811;min-height:0}
+.pane.chosen{z-index:4;outline:3px solid #f9c779;transform:translateY(-3px)}
+.pane.fixed{outline:1px solid #ffda9f}
+.windowshot{border:1cqh solid #fff1d7;padding:0;overflow:hidden}
+.sliver{position:absolute;left:39%;top:27%;width:25%;height:39%;background-position:right bottom;background-size:200% 200%;transform:rotate(-7deg);border:4px solid #ffedcd;box-shadow:0 8px 10px #20110c88}
+.glare{position:absolute;inset:0;background:radial-gradient(ellipse 40% 74% at 75% 43%,#fffde8 5%,#fff2c2f7 33%,#ffe7a3e8 56%,transparent);opacity:var(--shine,1);pointer-events:none}
+.lampcontrol{position:absolute;left:1%;top:27%;width:20%;height:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2cqh;font-size:3.5cqh;color:#ffe6bc}
+.lampcontrol input{width:85%;height:44px}
+.lampcontrol button{border-block:1px solid #d7aa65}
+.edge2{position:absolute;right:2%;top:50%;width:18%;transform:translateY(-50%);text-align:center;color:#ffe0a4;font-size:3.65cqh;word-break:keep-all}
+.edge2 button{width:100%;margin-top:2cqh;border-block:1px solid #bc915b;padding:.4em 0}
+.edge2 button:disabled{opacity:.4}
+.mark2{position:absolute;border:1px solid #fdcb7b;border-radius:100%;box-shadow:0 0 5px #ffc163,inset 0 0 5px #ffc163;pointer-events:none}
+.detail2{position:absolute;left:50%;top:39%;transform:translate(-50%,-50%);height:61cqh;aspect-ratio:1.6;background-size:290% auto;border:1cqh solid #f9e4bd;box-shadow:0 5px 30px #000a}
+.detail2.boothDetail{aspect-ratio:2880/3281;background-size:200% 200%}
+.detail2.heartShot{background-position:right top}
+.detail2.winkShot{background-position:right bottom}
+.postcard{display:flex;align-items:center;justify-content:center;flex-direction:column;background:radial-gradient(ellipse,#fff4d9,#d9b786);color:#753a31;font-family:Georgia,"AppleMyungjo",serif}
+.postcard:after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,transparent 49.6%,#8c633d55 50%,#fffffb66 50.3%,transparent 50.6%),linear-gradient(transparent 49.6%,#8c633d55 50%,#fffc 50.4%,transparent 51%)}
+.stamp2{width:46cqh;height:46cqh;border-radius:50%;border:1.5cqh double #8e3934;font:bold 4cqh/1.3 Georgia;color:#8e3934;transform:rotate(-8deg);background:none;letter-spacing:.06em}
+.stamp2 strong{display:block;font-size:6cqh;letter-spacing:0}
+.fold2{background:linear-gradient(170deg,#fbedd5,#c39d6f);box-shadow:0 -3px 9px #603e2455;width:100%;font-size:3.8cqh;letter-spacing:.06em;position:relative;z-index:2}
+.reels{display:flex;gap:7cqh;position:absolute;top:40%;left:50%;transform:translate(-50%,-50%) rotate(7deg)}
+.reels i{width:14cqh;height:14cqh;border-radius:50%;background:repeating-conic-gradient(#eee1cb 0deg 22deg,#443630 22deg 60deg);border:2cqh solid #232024;animation:rewind .4s linear infinite}
+@keyframes rewind{to{rotate:-360deg}}
+.rewindBg{position:absolute;inset:0;background:url('../assets/backgrounds/table.png') 100% 30%/400% auto}
+.twoNotes{position:absolute;inset:15% 7% 8%;display:grid;grid-template-columns:45% 50%;gap:5%;align-items:center}
+.twoNotes .list{width:100%}.twoNotes .list button{font-size:3.6cqh}
+.twoNotes article{font-size:3.7cqh;word-break:keep-all}
+.twoNotes h2{font-size:5cqh;color:#eec889}
+.twoNotes img{height:34cqh;max-width:100%;object-fit:contain}
+.two.room2{background:none}
+.cafe.fragment{background-image:url('../assets/objects/dec22.webp');background-position:right bottom;background-size:200% 200%;aspect-ratio:1.5}
+.two .bar button{position:relative;z-index:3}
+.two .bar{z-index:4}
+.two .hint{z-index:1}
+.twoNotes .list button{min-height:11cqh}
+.twoNotes .list{max-height:77cqh}
+@media(max-height:360px){.title h1{margin:1cqh 0 2cqh}.chapterLink{margin:0}.two .hint{font-size:11px}}
+.rewindBg{background-size:300% auto;background-position:100% 58%;background-repeat:no-repeat}
+.reels{left:72%;top:40%;gap:36cqh}
+.reels i{width:13cqh;height:13cqh}
+@keyframes slideCard{from{opacity:.1;transform:translate(-50%,-50%) rotateY(-75deg)}to{opacity:1;transform:translate(-50%,-50%) rotateY(0)}}
+.postcard{animation:slideCard .55s ease-out}
+.pane{transition:box-shadow .17s}
+.windowshot{background-size:100% 100%}
+@media(prefers-reduced-motion:reduce){.postcard,.reels i{animation:none}}
+.sheet2,.windowshot.booth{aspect-ratio:2880/3281}
+.sheet2 .pane,.windowshot.booth,.sliver,.cafe.fragment{background-image:url('../assets/objects/dec22.webp')}
+.cafe.fragment,.sliver{aspect-ratio:2880/3281;width:auto}
