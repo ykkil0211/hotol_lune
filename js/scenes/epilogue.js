@@ -66,10 +66,10 @@ function resumeEpilogue(){
    if(a==='epOpen'){hiss(2500,.3,.1);nextEpilogue('letter')}
   })
   case 'letter':return letterEpilogue()
-  case 'handoff':return epilogueScreen('<div class="epQuiet"><p>채린아, 이제 화면에서 잠깐 눈을 떼고<br>네 옆에 있는 나한테 손을 내밀어 줄래?</p>'+btn('오늘의 이야기 닫기','epFinish','epButton primary')+'</div>',a=>{
+  case 'handoff':return epilogueScreen('<div class="epQuiet"><p>채린아, 이제 화면에서 잠깐 눈을 떼고<br>자기 옆에 있는 나한테 손을 내밀어 줄래?</p>'+btn('오늘의 이야기 닫기','epFinish','epButton primary')+'</div>',a=>{
    if(a==='epFinish')nextEpilogue('complete')
   })
-  case 'complete':return epilogueScreen('<div class="epQuiet epEnd"><div class="epAlbumPhoto"></div><div><small>HOTEL LUNE　 /　 12.22</small><h2>이번엔 같이</h2><p>'+ (fifthReplies[s.fifth?.reply]?.caption??'오늘 네 옆에 앉아서') +'</p><div class="epEndActions">'+btn('편지 다시 읽기','epAgain','epButton primary')+btn('제목으로','epHome','epButton')+'</div></div></div>',a=>{
+  case 'complete':return epilogueScreen('<div class="epQuiet epEnd"><div class="epAlbumPhoto"></div><div><small>HOTEL LUNE　 /　 12.22</small><h2>이번엔 같이</h2><p>'+ (fifthReplies[s.fifth?.reply]?.caption??'오늘 자기 옆에 앉아서') +'</p><div class="epEndActions">'+btn('편지 다시 읽기','epAgain','epButton primary')+btn('제목으로','epHome','epButton')+'</div></div></div>',a=>{
    if(a==='epAgain'){s.epilogue.page=0;nextEpilogue('letter')}
   })
  }
