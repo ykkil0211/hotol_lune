@@ -20,11 +20,18 @@ function epilogueScreen(body,action){
   action(a)
  })
 }
+function updateLetterScrollHint(){
+ const hint=$('.epScrollHint')
+ if(!hint)return
+ const sheet=$('.epSheetText')
+ hint.hidden=sheet.scrollHeight<=sheet.clientHeight+1
+}
+window.addEventListener('resize',updateLetterScrollHint)
 function letterEpilogue(){
  const page=s.epilogue.page
  const last=page===finalLetter.length-1
  const paragraphs=finalLetter[page].map(line=>'<p>'+line+'</p>').join('')
- ui(veil('<article class="epLetter"><header><span>TO. 채린</span><span>'+(page+1)+' / '+finalLetter.length+'</span>'+btn('제목','epHome','epButton')+'</header><div class="epSheetText">'+paragraphs+'</div><footer>'+
+ ui(veil('<article class="epLetter"><header><span>TO. 채린</span><span>'+(page+1)+' / '+finalLetter.length+'</span>'+btn('제목','epHome','epButton')+'</header><div class="epSheetText" role="region" aria-label="편지 본문" tabindex="0">'+paragraphs+'</div><footer><span class="epScrollHint" hidden>본문을 위아래로 밀어 읽기</span>'+
  (page?btn('‹ 이전','epPrev','epButton'):'')+btn(last?'편지 덮기':'다음 장　›','epNext','epButton primary')+'</footer></article>','epRead'),a=>{
   if(a==='epHome')return title()
   if(a==='epPrev'&&page>0)s.epilogue.page--
@@ -35,6 +42,8 @@ function letterEpilogue(){
   save()
   letterEpilogue()
  })
+ $('.epSheetText').scrollTop=0
+ updateLetterScrollHint()
 }
 function resumeEpilogue(){
  const step=s.epilogue.step
