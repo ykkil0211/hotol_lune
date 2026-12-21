@@ -71,7 +71,7 @@ function resumeFour(){
   }
   case 'draft':return follow('draft','assembled')
   case 'clues':return nextFour('assembled')
-  case 'assembled':return fourthScreen('<div class="archiveBody"><article class="archivePaper draftPaper"><h2>채린에게</h2><p>사진관 문 앞에서 일곱 분을 서성였는데,<br>네가 마지막에 윙크한 걸 보니까<br>그때 못 한 말이 생각났어.</p>'+btn('현욱이 첫 줄을 읽는다','read4','archiveAction')+'</article></div>',a=>{if(a==='read4')nextFour('read')})
+  case 'assembled':return fourthScreen('<div class="archiveBody"><article class="archivePaper draftPaper"><h2>채린에게</h2><p>사진관 문 앞에서 일곱 분을 서성였는데,<br>자기가 마지막에 윙크한 걸 보니까<br>그때 못 한 말이 생각났어.</p>'+btn('현욱이 첫 줄을 읽는다','read4','archiveAction')+'</article></div>',a=>{if(a==='read4')nextFour('read')})
   case 'read':return follow('read','insert',surface('<div class="detail2 boothDetail winkShot"></div>',true))
   case 'insert':return fourthScreen('<div class="archiveBody"><article class="archivePaper draftPaper"><h2>봉투에서 나온 쪽지</h2><p>테이프 B면은 둘이 같이.</p>'+btn('쪽지를 건넨다','note4','archiveAction')+'</article></div>',a=>{if(a==='note4')nextFour('after')})
   case 'after':return follow('after','complete')
